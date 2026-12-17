@@ -117,6 +117,7 @@ Organized by target system.
 - [Hercules](http://www.hercules-390.org/) (Mainframe sysytems, including: IBM System/370, ESA/390, z/Architecture)
 - [MAME/MESS](https://www.mamedev.org/) ([wide variety](http://www.progettoemma.net/mess/) of arcade/video game machines and vintage CPUs)
 - [PCE](http://www.hampa.ch/pce/) (Atari ST, IBM PC5150, and 68k Mac emulation)
+- [PlayRetroHub local ROM player](https://playretrohub.com/play/?upload=1) (browser-based multi-system emulation front end with a local-file picker for authorized NES, Game Boy, SNES and other console images)
 - [QEMU](https://www.qemu.org/) (can also do various SPARC, MiPS, ARM, RISC-V, and other machines, see https://wiki.qemu.org/Documentation/Platforms)
 - [SimH](http://simh.trailing-edge.com/) (Multi-system early microprocessor emulator)
 - [Retro Virtual Machine](https://www.retrovirtualmachine.org/) (various Amstrad, MSX, Sega machines, ZX Spectrum)
