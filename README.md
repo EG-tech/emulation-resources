@@ -30,6 +30,7 @@ Organized by target system.
 - [VirtualBox](https://www.virtualbox.org/) (x86 PC virtualization)
 - [VMware](https://www.vmware.com/products/personal-desktop-virtualization.html) (x86 PC virtualization) - I think Workstation Player is the current free product/version for Windows + Linux, and Fusion for Macs, but good luck sorting that out
 - [QEMU](https://www.qemu.org/) (x86 PC virtualization)
+- [Lion-QEMU-Kit](https://github.com/Zjr0118/Lion-QEMU-Kit) (one-click OpenCore/OVMF kit + scripts: Mac OS X Lion 10.7.5 in QEMU pure-TCG on Windows/Linux, no KVM required)
   - [Qiwi](https://gitlab.com/eg-tech/qiwi) (QEMU launcher; cross-platform Python app; developed by yours truly, feedback welcome :smile: )
   - [AQEMU](https://github.com/tobimensch/aqemu) (QEMU front-end, not actively developed and must be compiled from source)
   - [UTM](https://mac.getutm.app/) (QEMU front-end, for macOS)
